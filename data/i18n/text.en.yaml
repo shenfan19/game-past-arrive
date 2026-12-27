@@ -318,7 +318,9 @@ ui:
         p:
           - I am Fan Shen, a researcher in dynamical systems modelling and simulation, and this is my personal project. I designed its data structures and calculation logic.
           - Every era is a public YAML model. Employees and historical figures are agents that pick actions by utility, events are random but seeded, and every run is compared with the same seed run without the employee. The code only interprets the files. Each number carries a source tag that tells historical facts, models, game assumptions and calibrated values apart, and in developer mode the wiki lists the formulas and variables. The engine is a simplified JavaScript version of an engine improved from the research project’s backend, and the models in this prototype are not fitted to data.
+          - An event in history seldom has a single cause. Disease, water, exhaustion, injury and what people feel press together, and that is how it came out as it did. Systems science, as I understand it, studies how many parts, once connected, bring about results that no single part shows alone. Every report is compared with the run in which nobody was sent, to see how much the rest moves when one thing is moved.
           - Life Matters (LM) is an open research project I proposed. It builds the LM format in YAML to bring together findings from parts of medicine, psychology and sociology, and uses dynamical models to describe how the elements of everyday life affect health. The format is open, in the hope that people will use it, build models with it, share them and work together. It is still under development.
+          - 'That is why this game is built on LM: the traveller''s body is worked out by an LM model, while historical events, the choices of people and the settlement follow the rules of the game.'
         links: 0
       - h: Credits and licence
         credits: true
