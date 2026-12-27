@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.23.1, 2026-12-27
+
+- About says how systems science and Life Matters come into the game.
+
 ## 0.23.0, 2026-12-26
 
 - The English title is now The Past Is Yet to Arrive, in the game, About, the share image and the READMEs. The Chinese title stays 白露未晞.
