@@ -272,6 +272,14 @@ tags:
   guangzhou: Guangzhou
 ui:
   about:
+    intro:
+      - Could people of today, sent back to the past, keep themselves safe? Can hindsight mend the regrets of history, or is there nothing to be done after all?
+      - You run a time-travel agency and send your staff to turning points in history. Choose the people, pack their gear, wait for their return and read the reports they bring. A report tells you what really changed, compared with the run in which nobody was sent.
+      - The same event is run twice, once with somebody sent and once without, and the comparison is the report of each mission. The staff and their stories are fictional. The outcomes hold only within the game and are not judgements about history.
+    author:
+      - I am Fan Shen, and I work on the modelling, simulation and optimisation of dynamical systems. This game is an offshoot made alongside my research; its story, code, text and visuals were made with the help of AI.
+      - Changes in the body of the traveller are worked out by a model of Life Matters (LM). The course of historical events draws on historical records and later research; the choices of people and the settlement follow the rules of the game. LM is my open research project, which hopes to bring systems science into everyone’s daily life. Its models, data and other material come from existing papers, research statistics and historical records; where there is no evidence yet, assumptions fill the gap and are marked as such. What LM does is build them into systems, and then compute, analyse and optimise. A game is only one form of its use. To keep it light and quick to compute, the game runs a simplified engine, and some numbers were adjusted for play. It is not medical advice.
+      - If you do research in history, the history of medicine, public health, epidemiology or systems science, whether to provide or check literature and data, or to build models and write together, you are most welcome to [write to me]. Any comments on the game itself, and any collaboration on it, are just as welcome.
     update_notes: Update notes
     content_credit:
       mail: email
@@ -297,8 +305,8 @@ ui:
       - h: Introduction
         echoes: true
         dedication: true
-        p:
-          - You run a time-travel agency, sending employees into the past and reading the reports they bring home.
+        intro: true
+        p: []
       - h: Disclaimer
         preview: true
         review: true
@@ -314,14 +322,11 @@ ui:
           - The game is released under the MIT License. The interface and logic are static web files with no backend, and the data files are YAML, read with js-yaml, which is also MIT licensed.
           - Suggestions and criticism are very welcome, and so are ideas for new events and employees, and any data or sources that could make them more accurate. Events with their relics, employees, traits and translations are plain yaml cards in the cards folder, and cards/README.md shows how to add one.
           - Contributions that are adopted are published here under your name, a name or a pen name as you prefer, and the work remains yours. Like the game, they are released under the MIT License, so that others can keep using and improving them. Please add a source to any historical claim, so that it can be checked.
-      - h: Author
-        p:
-          - I am Fan Shen, a researcher in dynamical systems modelling and simulation, and this is my personal project. I designed its data structures and calculation logic.
           - Every era is a public YAML model. Employees and historical figures are agents that pick actions by utility, events are random but seeded, and every run is compared with the same seed run without the employee. The code only interprets the files. Each number carries a source tag that tells historical facts, models, game assumptions and calibrated values apart, and in developer mode the wiki lists the formulas and variables. The engine is a simplified JavaScript version of an engine improved from the research project’s backend, and the models in this prototype are not fitted to data.
-          - An event in history seldom has a single cause. Disease, water, exhaustion, injury and what people feel press together, and that is how it came out as it did. Systems science, as I understand it, studies how many parts, once connected, bring about results that no single part shows alone. Every report is compared with the run in which nobody was sent, to see how much the rest moves when one thing is moved.
-          - Life Matters (LM) is an open research project I proposed. It builds the LM format in YAML to bring together findings from parts of medicine, psychology and sociology, and uses dynamical models to describe how the elements of everyday life affect health. The format is open, in the hope that people will use it, build models with it, share them and work together. It is still under development.
-          - 'That is why this game is built on LM: the traveller''s body is worked out by an LM model, while historical events, the choices of people and the settlement follow the rules of the game.'
-        links: 0
+      - h: Author and collaboration
+        author: true
+        p: []
+        links: true
       - h: Credits and licence
         credits: true
         p:

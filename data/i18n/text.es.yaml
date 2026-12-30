@@ -8902,6 +8902,14 @@ tags:
   guangzhou: Guangzhou
 ui:
   about:
+    intro:
+      - ¿Sabría protegerse una persona de hoy enviada al pasado? ¿Puede la mirada retrospectiva reparar las penas de la historia, o al final no hay nada que hacer?
+      - Diriges una agencia de viajes en el tiempo y envías a tu personal a momentos decisivos de la historia. Elige a las personas, prepara su equipaje, espera su regreso y lee los informes que traen. El informe te dice qué cambió de verdad, en comparación con la vez en que no se envió a nadie.
+      - El mismo suceso se calcula dos veces, una con alguien enviado y otra sin nadie, y la comparación es el informe de cada misión. El personal y sus historias son ficticios. Los resultados solo valen dentro del juego y no son juicios sobre la historia.
+    author:
+      - Soy Fan Shen e investigo el modelado, la simulación y la optimización de sistemas dinámicos. Este juego es un derivado hecho al margen de mi investigación; la historia, el código, los textos y las imágenes se hicieron con ayuda de la IA.
+      - Los cambios en el cuerpo del viajero se calculan con un modelo de Life Matters (LM). El curso de los hechos históricos se apoya en registros históricos y en investigaciones posteriores; las decisiones de las personas y la resolución siguen las reglas del juego. LM es mi proyecto de investigación abierto, que aspira a llevar la ciencia de sistemas a la vida diaria de todos. Sus modelos, datos y materiales proceden de artículos, estadísticas de investigación y registros históricos ya existentes; donde aún no hay pruebas, se completan con supuestos, señalados como tales. Lo que hace LM es construir con ellos sistemas y, después, calcular, analizar y optimizar. Un juego es solo una de sus formas de aplicación. Para que sea ligero y rápido de calcular, usa un motor simplificado, y algunos valores se ajustaron para el juego. No es consejo médico.
+      - Si investigas en historia, historia de la medicina, salud pública, epidemiología o ciencia de sistemas, ya sea para aportar o contrastar bibliografía y datos, o para modelar y escribir juntos, [escríbeme] cuando quieras. Cualquier comentario o colaboración sobre el propio juego es igual de bienvenido.
     version_line: '{v}, publicado el {date}'
     dedication: La primera versión se terminó el 19 de noviembre de 2026. La historia comienza ante la estatua de bronce del doctor Sun Yat-sen, en la universidad que lleva su nombre, en homenaje por el 160.º aniversario de su nacimiento.
     update_notes: Notas de actualización

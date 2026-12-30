@@ -8906,6 +8906,14 @@ tags:
   guangzhou: Guangzhou
 ui:
   about:
+    intro:
+      - Des gens d’aujourd’hui, envoyés dans le passé, sauraient-ils se protéger ? Le recul permet-il de réparer les regrets de l’histoire, ou n’y peut-on finalement rien ?
+      - Vous dirigez une agence de voyages dans le temps et envoyez vos employés aux tournants de l’histoire. Choisissez les personnes, préparez leurs affaires, attendez leur retour et lisez leurs rapports. Un rapport vous dit ce qui a vraiment changé, par rapport à la fois où personne n’a été envoyé.
+      - Le même événement est calculé deux fois, une fois avec quelqu’un sur place et une fois sans, et leur comparaison forme le rapport de chaque mission. Les employés et leurs histoires sont fictifs. Les résultats ne valent que dans le jeu et ne jugent pas l’histoire.
+    author:
+      - Je suis Fan Shen et je travaille sur la modélisation, la simulation et l’optimisation des systèmes dynamiques. Ce jeu est un dérivé réalisé en marge de mes recherches ; l’histoire, le code, les textes et les images ont été réalisés avec l’aide de l’IA.
+      - Les changements du corps du voyageur sont calculés par un modèle de Life Matters (LM). Le cours des événements historiques s’appuie sur les sources et les recherches ultérieures ; les choix des personnes et le règlement suivent les règles du jeu. LM est mon projet de recherche ouvert, qui voudrait mettre la science des systèmes au service de la vie quotidienne de chacun. Ses modèles, données et documents proviennent d’articles, de statistiques de recherche et de sources historiques existants ; là où les preuves manquent encore, des hypothèses comblent le vide et sont signalées comme telles. LM en construit des systèmes, puis calcule, analyse et optimise. Un jeu n’est qu’une forme d’application parmi d’autres. Pour rester léger et rapide à calculer, il utilise un moteur simplifié, et certaines valeurs ont été ajustées pour le jeu. Ce n’est pas un avis médical.
+      - Si vous faites de la recherche en histoire, histoire de la médecine, santé publique, épidémiologie ou science des systèmes, que ce soit pour apporter ou vérifier de la littérature et des données, ou pour modéliser et écrire ensemble, [écrivez-moi], vous êtes les bienvenus. Tout avis sur le jeu lui-même et toute collaboration sont également bienvenus.
     version_line: '{v}, publié le {date}'
     dedication: La première version a été achevée le 19 novembre 2026. L’histoire s’ouvre devant la statue en bronze du Dr Sun Yat-sen, à l’université qui porte son nom, en hommage au 160e anniversaire de sa naissance.
     update_notes: Notes de mise à jour

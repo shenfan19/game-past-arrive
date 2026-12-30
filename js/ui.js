@@ -1121,7 +1121,10 @@ export function createUI(D, ctx, DEV = false) {
     const secs = A.sections.map((sec, i) => {
       const heading = `<h3 id="about-${i}">${esc(sec.h)}</h3>`;
       const credits = sec.credits ? para(A.content_credit.design) : '';
-      const body = sec.p.map((x, k) => para(x) + (sec.links === k ? `<p>${links}</p>` : '')).join('');
+      // the words of a text in [ ] link to the mail address
+      const mailed = (h) => h.replace(/\[(.+?)\]/, (_, words) => `<a href="${esc(M.links.mail)}">${words}</a>`);
+      const lead = sec.intro ? A.intro.map((x, k) => (k ? para(x) : `<p><strong>${esc(x)}</strong></p>`)).join('') : sec.author ? A.author.map((x) => mailed(para(x))).join('') : '';
+      const body = lead + sec.p.map(para).join('') + (sec.links ? `<p>${links}</p>` : '');
       const review = sec.review ? contentNoticeHtml() : '';
       return heading + credits + review + body + (sec.dedication ? para(A.dedication) : '') + (sec.echoes ? echoes : '') + (sec.preview ? preview : '');
     }).join('');
